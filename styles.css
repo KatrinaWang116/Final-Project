@@ -1,0 +1,306 @@
+@font-face {
+    font-family: "PlayfairCustom";
+    src: url("fonts/PlayfairDisplay-Regular.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "PlayfairCustom";
+    src: url("fonts/PlayfairDisplay-Bold.woff2") format("woff2");
+    font-weight: 700;
+    font-style: normal;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "PlayfairCustom", Georgia, serif;
+    background-color: #f7f3fb;
+    color: #2d1b45;
+    line-height: 1.7;
+}
+
+img,
+video {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 1rem;
+}
+
+.site-header {
+    background: linear-gradient(135deg, #2e0f4f, #4b1f73, #7d5ba6);
+    color: #ffffff;
+    text-align: center;
+    padding: 3rem 1rem 1.5rem 1rem;
+}
+
+.header-content {
+    max-width: 850px;
+    margin: 0 auto 1.5rem auto;
+}
+
+.small-title {
+    text-transform: uppercase;
+    letter-spacing: 0.12rem;
+    font-size: 0.9rem;
+    color: #eadcff;
+    margin-bottom: 0.5rem;
+}
+
+h1 {
+    font-size: 2.7rem;
+    margin-bottom: 0.75rem;
+}
+
+h2 {
+    color: #4b1f73;
+    font-size: 1.7rem;
+    margin-bottom: 0.8rem;
+}
+
+p {
+    font-size: 1rem;
+    margin-bottom: 1rem;
+}
+
+.main-nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1.2rem;
+}
+
+a:link {
+    color: #6f45a5;
+}
+
+a:visited {
+    color: #5b3a7a;
+}
+
+a:hover {
+    color: #8a63b8;
+    text-decoration: underline;
+}
+
+a:active {
+    color: #2e0f4f;
+}
+
+.main-nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 700;
+    border-bottom: 2px solid transparent;
+}
+
+.main-nav a:visited {
+    color: #ffffff;
+}
+
+.main-nav a:hover {
+    color: #eadcff;
+    border-bottom-color: #eadcff;
+    text-decoration: none;
+}
+
+main {
+    width: 92%;
+    max-width: 1100px;
+    margin: 2rem auto;
+    display: grid;
+    gap: 2rem;
+}
+
+.hero-section,
+.photo-story,
+.experience-block,
+.career-hero,
+.page-intro,
+.closing-section,
+.info-card {
+    background-color: #ffffff;
+    border: 2px solid #e5d8f4;
+    border-radius: 1.25rem;
+    padding: 1.5rem;
+    box-shadow: 0 8px 20px rgba(67, 28, 104, 0.08);
+}
+
+.hero-section,
+.photo-story,
+.experience-block,
+.career-hero {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    align-items: center;
+}
+
+.intro-grid,
+.career-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+}
+
+.info-card {
+    background: linear-gradient(135deg, #ffffff, #f3ebfc);
+}
+
+.info-card,
+.experience-block,
+.photo-story,
+.career-hero,
+.page-intro,
+.closing-section {
+    transition: transform 0.2s ease, border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.info-card:hover,
+.experience-block:hover,
+.photo-story:hover,
+.career-hero:hover,
+.page-intro:hover,
+.closing-section:hover {
+    transform: translateY(-4px);
+    border-color: #8a63b8;
+    box-shadow: 0 12px 24px rgba(67, 28, 104, 0.14);
+}
+
+.hero-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 1rem;
+}
+
+.button-link,
+.action-button {
+    display: inline-block;
+    background: linear-gradient(135deg, #4b1f73, #6f45a5);
+    color: #ffffff;
+    border: none;
+    border-radius: 0.75rem;
+    padding: 0.8rem 1.1rem;
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.button-link:visited {
+    color: #ffffff;
+}
+
+.button-link:hover,
+.action-button:hover {
+    background: linear-gradient(135deg, #5b2d85, #825bb0);
+    color: #ffffff;
+    text-decoration: none;
+}
+
+figure figcaption {
+    color: #6a4d89;
+    font-size: 0.9rem;
+    font-style: italic;
+    text-align: center;
+    margin-top: 0.6rem;
+}
+
+.site-footer {
+    background: linear-gradient(135deg, #2e0f4f, #4b1f73);
+    color: #f5effd;
+    text-align: center;
+    padding: 1.5rem 1rem;
+    margin-top: 2rem;
+}
+
+.site-footer p {
+    margin-bottom: 0;
+}
+
+.highlight-career {
+    background-color: #fff4c2;
+    border: 2px solid #d7a82f;
+    border-radius: 0.75rem;
+    padding: 0.75rem;
+    color: #3d2354;
+}
+
+.night-mode {
+    background-color: #13091f;
+    color: #f5effd;
+}
+
+.night-mode .site-header,
+.night-mode .site-footer {
+    background: linear-gradient(135deg, #12051f, #241036);
+}
+
+.night-mode .hero-section,
+.night-mode .photo-story,
+.night-mode .experience-block,
+.night-mode .career-hero,
+.night-mode .page-intro,
+.night-mode .closing-section,
+.night-mode .info-card {
+    background-color: #211333;
+    border-color: #5e3d80;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+}
+
+.night-mode .info-card {
+    background: linear-gradient(135deg, #211333, #2b193f);
+}
+
+.night-mode h2 {
+    color: #eadcff;
+}
+
+.night-mode figure figcaption {
+    color: #d8c4f0;
+}
+
+.night-mode .button-link,
+.night-mode .action-button {
+    background: linear-gradient(135deg, #6f45a5, #9b75c7);
+}
+
+.night-mode .button-link:hover,
+.night-mode .action-button:hover {
+    background: linear-gradient(135deg, #825bb0, #b392d6);
+}
+
+@media (min-width: 750px) {
+    h1 {
+        font-size: 3.3rem;
+    }
+
+    .hero-section,
+    .photo-story,
+    .experience-block,
+    .career-hero {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .intro-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .career-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    main {
+        width: 90%;
+    }
+}
